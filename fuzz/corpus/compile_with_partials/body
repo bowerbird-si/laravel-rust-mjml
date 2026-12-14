@@ -1,0 +1,5 @@
+part.mjml
+---
+<mj-section><mj-column><mj-text>Paid</mj-text></mj-column></mj-section>
+---
+<mjml><mj-body><mj-include path="part.mjml" type="mjml" /></mj-body></mjml>

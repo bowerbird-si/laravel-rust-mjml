@@ -8,4 +8,8 @@ versioning rules: while the version is `0.x`, a minor release may break, a patch
 
 ### Added
 
-- The package scaffold.
+- `MjmlCompiler`, `MjmlCompilerBuilder`, and `compile` compiling MJML with `mrml 7` (`parse` and `render` only — no filesystem or HTTP include loaders) and inlining CSS via `laravel-rust-mail-css-inliner` / `laravel-rust-mail-css-inliner-core` (`LinkPolicy::Ignore` by default).
+- Bounded in-memory partial support (`with_partial` + `BoundedIncludes` expansion budget), input/output byte limits (`DEFAULT_MAX_INPUT_BYTES = 512 KiB`, `DEFAULT_MAX_OUTPUT_BYTES = 2 MiB`), HTTPS-only `with_social_icon_origin`, and a pre-parse guard for malformed conditional comments.
+- Brand-free `EmailTemplate`, `EmailTheme`, and `RenderedEmail` builder generating XML-escaped MJML with validated `#RGB`/`#RRGGBB` colors, strict `http://`/`https://` CTA URLs, real `mrml` + CSS-inliner rendering, and plain-text output.
+- Default `laravel` feature adding `MjmlMailable` (`laravel::mail::Mailable`), `RenderedEmail::into_message`, and `MjmlCompiler::build_message`.
+- Threat model (`design/threat-model.md`) and three libFuzzer targets (`compile_mjml`, `compile_with_partials`, `email_template`) with 18 committed synthetic seed corpus files.

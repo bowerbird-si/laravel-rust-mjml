@@ -1,0 +1,5 @@
+header.mjml
+---
+<mj-title>Receipt</mj-title>
+---
+<mjml><mj-head><mj-include path="header.mjml" type="mjml" /></mj-head><mj-body /></mjml>

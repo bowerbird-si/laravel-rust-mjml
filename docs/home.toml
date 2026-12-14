@@ -1,0 +1,64 @@
+tagline = "MJML email compiler with mrml and CSS inlining via laravel-rust-mail-css-inliner."
+lead = "Compile responsive MJML emails in Rust with mrml and inline CSS via laravel-rust-mail-css-inliner, with safe in-memory partials, bounded input/output limits, brand-free transactional templates, and Laravel 0.3 Mailable integration."
+install = "cargo add laravel-rust-mjml --git https://github.com/bowerbird-si/laravel-rust-mjml"
+
+[[feature]]
+title = "Real MJML compilation with mrml"
+text = "Compiles MJML 4 markup with `mrml` (`parse` and `render` only — no filesystem or HTTP include loaders), rejecting `<mj-include>` by default and resolving only registered in-memory partials under an expansion budget."
+
+[[feature]]
+title = "CSS inlining with mail-css-inliner"
+text = "Inlines `<mj-style>` blocks and optional extra CSS via `laravel-rust-mail-css-inliner` with `LinkPolicy::Ignore` by default, keeping rendered output bounded before and after inlining."
+
+[[feature]]
+title = "Brand-free transactional builder"
+text = "`EmailTemplate` and `EmailTheme` generate XML-escaped MJML with neutral defaults, no hardcoded footer, validated `#RGB`/`#RRGGBB` colors, strict `http://`/`https://` CTA links, and plain-text output."
+
+[[feature]]
+title = "Laravel 0.3 Mailable or standalone"
+text = "Default `laravel` feature adds `MjmlMailable` for `mail::render`, `mail::send`, and `mail::fake()`; disable default features to compile MJML and inline CSS without `laravel-rust`."
+
+[[example]]
+title = "Compile raw MJML and render a transactional email"
+text = "Compile MJML with inlined `<mj-style>` CSS and render a brand-free transactional template."
+lang = "rust"
+code = """
+use laravel_rust_mjml::{EmailTemplate, MjmlError, compile};
+
+fn main() -> Result<(), MjmlError> {
+    let html = compile(
+        r#"<mjml>
+  <mj-head><mj-style>.notice div { color: #036 !important; }</mj-style></mj-head>
+  <mj-body><mj-section><mj-column>
+    <mj-text css-class="notice">Payment received.</mj-text>
+  </mj-column></mj-section></mj-body>
+</mjml>"#,
+    )?;
+    assert!(html.contains("color: #036"));
+
+    let email = EmailTemplate::new("Receipt", "Payment received")
+        .with_paragraph("Your receipt is ready.")
+        .with_cta("View receipt", "https://example.com/receipts/42")
+        .render()?;
+    assert!(email.text.contains("https://example.com/receipts/42"));
+    Ok(())
+}
+"""
+
+[[example]]
+title = "Build a Laravel 0.3 Mailable"
+text = "Wrap an `EmailTemplate` or raw MJML in `MjmlMailable` to produce a `laravel::mail::Message`."
+lang = "rust"
+code = """
+use laravel::mail::Mailable;
+use laravel_rust_mjml::{EmailTemplate, EmailTheme, MjmlMailable};
+
+fn build_mail() -> laravel::Result<laravel::mail::Message> {
+    let theme = EmailTheme::default().accent("#036")?;
+    let template = EmailTemplate::new("Receipt", "Payment received")
+        .with_paragraph("Your receipt is ready.")
+        .with_cta("View receipt", "https://example.com/receipts/42")
+        .with_theme(theme);
+    MjmlMailable::from_template(template).build()
+}
+"""

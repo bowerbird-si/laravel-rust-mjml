@@ -1,0 +1,5 @@
+part.html
+---
+<p>Receipt details</p>
+---
+<mjml><mj-body><mj-include path="part.html" type="html" /></mj-body></mjml>

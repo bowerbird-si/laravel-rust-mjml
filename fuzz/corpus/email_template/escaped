@@ -1,0 +1,11 @@
+<Receipt>
+---
+Payment & details
+---
+<span>Paid</span>
+---
+"View"
+---
+https://example.test/?q="quoted"&b=2
+---
+#123456
