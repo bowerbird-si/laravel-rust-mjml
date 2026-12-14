@@ -3,7 +3,7 @@
 Install `laravel-rust-mjml` alongside Laravel for Rust 0.3:
 
 ```shellscript
-cargo add laravel-rust-mjml --git https://github.com/bowerbird-si/laravel-rust-mjml
+cargo add laravel-rust-mjml
 ```
 
 ## Compile MJML and render a Laravel mailable

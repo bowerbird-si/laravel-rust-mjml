@@ -1,7 +1,7 @@
 # laravel-rust-mjml
 
 <!-- kit:badges -->
-[![CI](https://img.shields.io/github/actions/workflow/status/bowerbird-si/laravel-rust-mjml/ci.yml?branch=main&style=flat&logo=githubactions&logoColor=white&label=CI)](https://github.com/bowerbird-si/laravel-rust-mjml/actions/workflows/ci.yml) [![status: pre-release](https://img.shields.io/badge/status-pre--release-orange?style=flat)](#status-and-licence) [![docs](https://img.shields.io/badge/docs-guide-blue?style=flat&logo=readthedocs)](https://github.com/bowerbird-si/laravel-rust-mjml/blob/main/docs/index.md) [![MSRV 1.99](https://img.shields.io/badge/MSRV-1.99-blue?style=flat&logo=rust)](#compatibility) [![Licence: MIT](https://img.shields.io/badge/licence-MIT-blue?style=flat)](LICENSE)
+[![CI](https://img.shields.io/github/actions/workflow/status/bowerbird-si/laravel-rust-mjml/ci.yml?branch=main&style=flat&logo=githubactions&logoColor=white&label=CI)](https://github.com/bowerbird-si/laravel-rust-mjml/actions/workflows/ci.yml) [![status: alpha](https://img.shields.io/badge/status-alpha-orange?style=flat)](#status-and-licence) [![crates.io](https://img.shields.io/crates/v/laravel-rust-mjml?style=flat&logo=rust&label=crates.io)](https://crates.io/crates/laravel-rust-mjml) [![docs.rs](https://img.shields.io/docsrs/laravel-rust-mjml?style=flat&logo=docsdotrs&label=docs.rs)](https://docs.rs/laravel-rust-mjml) [![MSRV 1.99](https://img.shields.io/badge/MSRV-1.99-blue?style=flat&logo=rust)](#compatibility) [![Licence: MIT](https://img.shields.io/badge/licence-MIT-blue?style=flat)](LICENSE)
 <!-- /kit:badges -->
 
 MJML email compiler with `mrml` and CSS inlining via `laravel-rust-mail-css-inliner` for Laravel for Rust. Compile MJML documents with safe in-memory partials and strict input/output byte caps, build brand-free transactional emails with XML escaping and validated links via `EmailTemplate`, and send them through Laravel 0.3 with `MjmlMailable`.
@@ -9,7 +9,7 @@ MJML email compiler with `mrml` and CSS inlining via `laravel-rust-mail-css-inli
 ## Quick start
 
 ```shellscript
-cargo add laravel-rust-mjml --git https://github.com/bowerbird-si/laravel-rust-mjml
+cargo add laravel-rust-mjml
 ```
 
 ```rust

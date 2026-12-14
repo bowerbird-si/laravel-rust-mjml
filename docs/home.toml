@@ -1,6 +1,6 @@
 tagline = "MJML email compiler with mrml and CSS inlining via laravel-rust-mail-css-inliner."
 lead = "Compile responsive MJML emails in Rust with mrml and inline CSS via laravel-rust-mail-css-inliner, with safe in-memory partials, bounded input/output limits, brand-free transactional templates, and Laravel 0.3 Mailable integration."
-install = "cargo add laravel-rust-mjml --git https://github.com/bowerbird-si/laravel-rust-mjml"
+install = "cargo add laravel-rust-mjml"
 
 [[feature]]
 title = "Real MJML compilation with mrml"

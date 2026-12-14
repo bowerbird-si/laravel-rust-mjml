@@ -40,7 +40,7 @@ fn custom_compiler() -> Result<MjmlCompiler, MjmlError> {
 Disable default features to compile MJML, inline CSS (`laravel-rust-mail-css-inliner-core`), and render `EmailTemplate` without depending on `laravel-rust`:
 
 ```shellscript
-cargo add laravel-rust-mjml --no-default-features --git https://github.com/bowerbird-si/laravel-rust-mjml
+cargo add laravel-rust-mjml --no-default-features
 ```
 
 ```rust

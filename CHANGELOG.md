@@ -6,6 +6,8 @@ versioning rules: while the version is `0.x`, a minor release may break, a patch
 
 ## [Unreleased]
 
+## [0.1.0] - 2026-12-14
+
 ### Added
 
 - `MjmlCompiler`, `MjmlCompilerBuilder`, and `compile` compiling MJML with `mrml 7` (`parse` and `render` only — no filesystem or HTTP include loaders) and inlining CSS via `laravel-rust-mail-css-inliner` / `laravel-rust-mail-css-inliner-core` (`LinkPolicy::Ignore` by default).
