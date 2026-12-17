@@ -1,6 +1,6 @@
 # Getting started
 
-Install `laravel-rust-mjml` alongside Laravel for Rust 0.3:
+Install `laravel-rust-mjml` alongside Laravel for Rust 0.4:
 
 ```shellscript
 cargo add laravel-rust-mjml
