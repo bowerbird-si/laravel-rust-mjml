@@ -20,11 +20,11 @@ laravel = ["dep:laravel-rust", "dep:laravel-rust-mail-css-inliner"]
 
 [dependencies]
 mrml = { version = "7", default-features = false, features = ["parse", "render"] }
-laravel-rust-mail-css-inliner-core = "0.3"
+laravel-rust-mail-css-inliner-core = "0.4"
 thiserror = "2"
 url = "2"
-laravel-rust = { version = "0.4", default-features = false, optional = true }
-laravel-rust-mail-css-inliner = { version = "0.3", default-features = false, optional = true }
+laravel-rust = { version = "0.5", default-features = false, optional = true }
+laravel-rust-mail-css-inliner = { version = "0.4", default-features = false, optional = true }
 
 [dev-dependencies]
 tokio = { version = "1", features = ["macros", "rt"] }

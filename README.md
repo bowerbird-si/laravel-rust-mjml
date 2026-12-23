@@ -1,10 +1,10 @@
 # laravel-rust-mjml
 
 <!-- kit:badges -->
-[![CI](https://img.shields.io/github/actions/workflow/status/bowerbird-si/laravel-rust-mjml/ci.yml?branch=main&style=flat&logo=githubactions&logoColor=white&label=CI)](https://github.com/bowerbird-si/laravel-rust-mjml/actions/workflows/ci.yml) [![status: alpha](https://img.shields.io/badge/status-alpha-orange?style=flat)](#status-and-licence) [![crates.io](https://img.shields.io/crates/v/laravel-rust-mjml?style=flat&logo=rust&label=crates.io)](https://crates.io/crates/laravel-rust-mjml) [![docs.rs](https://img.shields.io/docsrs/laravel-rust-mjml?style=flat&logo=docsdotrs&label=docs.rs)](https://docs.rs/laravel-rust-mjml) [![MSRV 1.99](https://img.shields.io/badge/MSRV-1.99-blue?style=flat&logo=rust)](#compatibility) [![Licence: MIT](https://img.shields.io/badge/licence-MIT-blue?style=flat)](LICENSE)
+[![CI](https://img.shields.io/github/actions/workflow/status/bowerbird-si/laravel-rust-mjml/ci.yml?branch=main&style=flat&logo=githubactions&logoColor=white&label=CI)](https://github.com/bowerbird-si/laravel-rust-mjml/actions/workflows/ci.yml) [![status: alpha](https://img.shields.io/badge/status-alpha-orange?style=flat)](#status-and-licence) [![crates.io](https://img.shields.io/crates/v/laravel-rust-mjml?style=flat&logo=rust&label=crates.io)](https://crates.io/crates/laravel-rust-mjml) [![docs.rs](https://img.shields.io/docsrs/laravel-rust-mjml?style=flat&logo=docsdotrs&label=docs.rs)](https://docs.rs/laravel-rust-mjml) [![MSRV 1.99](https://img.shields.io/badge/MSRV-1.99-blue?style=flat&logo=rust)](#compatibility) [![Licence: MIT](https://img.shields.io/badge/licence-MIT-blue?style=flat)](LICENSE) [![Discord](https://img.shields.io/badge/community-Discord-5865F2?style=flat&logo=discord)](https://bowerbird.si/community)
 <!-- /kit:badges -->
 
-MJML email compiler with `mrml` and CSS inlining via `laravel-rust-mail-css-inliner` for Laravel for Rust. Compile MJML documents with safe in-memory partials and strict input/output byte caps, build brand-free transactional emails with XML escaping and validated links via `EmailTemplate`, and send them through Laravel 0.3 with `MjmlMailable`.
+MJML email compiler with `mrml` and CSS inlining via `laravel-rust-mail-css-inliner` for Laravel for Rust. Compile MJML documents with safe in-memory partials and strict input/output byte caps, build brand-free transactional emails with XML escaping and validated links via `EmailTemplate`, and send them through Laravel 0.5 with `MjmlMailable`.
 
 ## Quick start
 
@@ -39,14 +39,14 @@ See the [compiled quick-start example](https://github.com/bowerbird-si/laravel-r
 
 ## Installation and configuration
 
-See the [getting started guide](https://github.com/bowerbird-si/laravel-rust-mjml/blob/main/docs/getting-started.md) for Laravel 0.3 `MjmlMailable` usage, [cookbook](https://github.com/bowerbird-si/laravel-rust-mjml/blob/main/docs/cookbook.md) for in-memory partials and `--no-default-features`, and [security guide](https://github.com/bowerbird-si/laravel-rust-mjml/blob/main/docs/security.md) for template trust boundaries and resource caps.
+See the [getting started guide](https://github.com/bowerbird-si/laravel-rust-mjml/blob/main/docs/getting-started.md) for Laravel 0.5 `MjmlMailable` usage, [cookbook](https://github.com/bowerbird-si/laravel-rust-mjml/blob/main/docs/cookbook.md) for in-memory partials and `--no-default-features`, and [security guide](https://github.com/bowerbird-si/laravel-rust-mjml/blob/main/docs/security.md) for template trust boundaries and resource caps.
 
 ## Compatibility
 
 <!-- kit:compatibility -->
 | Crate | Framework | Lowest supported | Latest tested | MSRV |
 | --- | --- | --- | --- | --- |
-| `laravel-rust-mjml` | `laravel-rust` 0.4 | 0.4.0 | 0.4.0 | 1.99 |
+| `laravel-rust-mjml` | `laravel-rust` 0.5 | 0.5.0 | 0.5.0 | 1.99 |
 <!-- /kit:compatibility -->
 
 <!-- kit:counts -->

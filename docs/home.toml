@@ -1,5 +1,5 @@
 tagline = "MJML email compiler with mrml and CSS inlining via laravel-rust-mail-css-inliner."
-lead = "Compile responsive MJML emails in Rust with mrml and inline CSS via laravel-rust-mail-css-inliner, with safe in-memory partials, bounded input/output limits, brand-free transactional templates, and Laravel 0.3 Mailable integration."
+lead = "Compile responsive MJML emails in Rust with mrml and inline CSS via laravel-rust-mail-css-inliner, with safe in-memory partials, bounded input/output limits, brand-free transactional templates, and Laravel 0.5 Mailable integration."
 install = "cargo add laravel-rust-mjml"
 
 [[feature]]
@@ -15,7 +15,7 @@ title = "Brand-free transactional builder"
 text = "`EmailTemplate` and `EmailTheme` generate XML-escaped MJML with neutral defaults, no hardcoded footer, validated `#RGB`/`#RRGGBB` colors, strict `http://`/`https://` CTA links, and plain-text output."
 
 [[feature]]
-title = "Laravel 0.3 Mailable or standalone"
+title = "Laravel 0.5 Mailable or standalone"
 text = "Default `laravel` feature adds `MjmlMailable` for `mail::render`, `mail::send`, and `mail::fake()`; disable default features to compile MJML and inline CSS without `laravel-rust`."
 
 [[example]]
@@ -46,7 +46,7 @@ fn main() -> Result<(), MjmlError> {
 """
 
 [[example]]
-title = "Build a Laravel 0.3 Mailable"
+title = "Build a Laravel 0.5 Mailable"
 text = "Wrap an `EmailTemplate` or raw MJML in `MjmlMailable` to produce a `laravel::mail::Message`."
 lang = "rust"
 code = """

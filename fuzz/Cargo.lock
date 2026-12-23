@@ -432,9 +432,9 @@ dependencies = [
 
 [[package]]
 name = "laravel-rust-mail-css-inliner-core"
-version = "0.3.0"
+version = "0.4.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "3d8856d603cc4703009325c711181bfd131cb04f46a39466045e15b13955d8dc"
+checksum = "3928d7224efc93c06d089875c5a27bd1ba402848f07c0b4fad9dd59e5a6b99b9"
 dependencies = [
  "cap-std",
  "css-inline",
@@ -446,7 +446,7 @@ dependencies = [
 
 [[package]]
 name = "laravel-rust-mjml"
-version = "0.2.0"
+version = "0.3.0"
 dependencies = [
  "laravel-rust-mail-css-inliner-core",
  "mrml",
